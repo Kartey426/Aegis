@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Logs
+logs/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+*.egg-info/
+
+# PDFs (reference docs, not source)
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db

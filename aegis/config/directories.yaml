@@ -1,0 +1,29 @@
+# Directories to monitor, grouped by tier.
+# Tier 1: highest signal — these rarely change legitimately.
+# Tier 2: watch only for new executables appearing.
+
+tier1:
+  - /usr/bin
+  - /usr/sbin
+  - /usr/lib
+  - /etc/cron.d
+  - /etc/crontab
+  - ~/.bashrc
+  - ~/.zshrc
+  - ~/.profile
+  - ~/.ssh/
+  - /etc/sudoers
+  - /etc/sudoers.d/
+
+tier2:
+  - ~/Downloads
+  - /tmp
+  - /var/tmp
+
+skip:
+  - ~/Documents
+  - ~/projects
+  - ~/code
+  - node_modules/
+  - .git/
+  - __pycache__/
